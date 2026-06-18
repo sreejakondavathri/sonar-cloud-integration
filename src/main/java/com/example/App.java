@@ -10,5 +10,8 @@ public class App {
             "Addition Result: "
             + calculator.add(10, 5)
         );
+
+        BadCode badCode = new BadCode();
+        badCode.demo();
     }
 }
